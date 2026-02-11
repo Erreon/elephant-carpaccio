@@ -1,0 +1,20 @@
+{
+  "name": "elephant-carpaccio",
+  "version": "1.0.0",
+  "description": "Slice features into the thinnest possible vertical slices using the Elephant Carpaccio technique. Includes skills for slicing stories, practicing the technique, and optimizing slices for AI agent delegation.",
+  "author": {
+    "name": "Jason Carpentier",
+    "url": "https://github.com/Erreon"
+  },
+  "repository": "https://github.com/Erreon/elephant-carpaccio",
+  "license": "MIT",
+  "keywords": [
+    "elephant-carpaccio",
+    "story-slicing",
+    "vertical-slicing",
+    "agile",
+    "decomposition",
+    "agentic",
+    "planning"
+  ]
+}

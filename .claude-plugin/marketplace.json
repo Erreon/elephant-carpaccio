@@ -1,0 +1,32 @@
+{
+  "name": "elephant-carpaccio",
+  "owner": {
+    "name": "Erreon"
+  },
+  "metadata": {
+    "description": "Elephant Carpaccio skills for thin vertical slicing"
+  },
+  "plugins": [
+    {
+      "name": "elephant-carpaccio",
+      "source": "./",
+      "description": "Slice features into the thinnest possible vertical slices using the Elephant Carpaccio technique.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jason Carpentier"
+      },
+      "homepage": "https://github.com/Erreon/elephant-carpaccio",
+      "repository": "https://github.com/Erreon/elephant-carpaccio",
+      "license": "MIT",
+      "keywords": [
+        "elephant-carpaccio",
+        "story-slicing",
+        "vertical-slicing",
+        "agile",
+        "agentic"
+      ],
+      "category": "development",
+      "tags": ["community-managed"]
+    }
+  ]
+}
